@@ -32,10 +32,7 @@ nav {
 .logo {
   font-size: 1.6rem;
   font-weight: 700;
-  background: linear-gradient(45deg, #a855f7, #9333ea, #c084fc);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: linear-gradient(-45deg, #2b0a3d, #4b0e70, #1a1f2b, #5b21b6);
 }
 
 /* Navbar links with underline animation */
@@ -64,12 +61,12 @@ nav {
   bottom: -6px;
   width: 0%;
   height: 2px;
-  background: #c084fc;
+  background: #58a6ff;
   transition: width 0.3s ease;
 }
 
 .nav-links a:hover {
-  color: #c084fc;
+  color: #58a6ff;
 }
 
 .nav-links a:hover::after {
@@ -234,6 +231,9 @@ nav {
   transform: translateY(-5px) scale(1.1);
 }
 
+
+
+
 /* ========== Glass Cards ========== */
 .glass-card {
   background: rgba(255, 255, 255, 0.05);
@@ -256,6 +256,7 @@ nav {
   text-align: center;
 }
 
+/* Title Styling */
 .section-title {
   font-size: 2.4rem;
   font-weight: 700;
@@ -304,6 +305,7 @@ nav {
   flex-direction: row-reverse;
 }
 
+/* Project Content */
 .project-content h3 {
   font-size: 1.8rem;
   color: #f3e8ff;
@@ -344,7 +346,7 @@ nav {
 
 /* Tech Icons */
 .tech-icons {
-  display: flex;
+  display: contents;
   gap: 12px;
   margin: 12px 0 18px;
   flex-wrap: wrap;
@@ -437,6 +439,7 @@ nav {
   background: linear-gradient(135deg, #9333ea, #5b21b6);
 }
 
+/* Row links (Project 3 fix) */
 .project-links.row-links {
   display: flex;
   gap: 14px;
@@ -465,6 +468,8 @@ nav {
   }
 }
 
+
+
 /* ========== Skills Section ========== */
 #skills {
   text-align: center;
@@ -473,7 +478,7 @@ nav {
 #skills h2 {
   font-size: 2rem;
   margin-bottom: 20px;
-  color: #c084fc;
+  color: #00e1ff;
 }
 
 .skills-grid {
@@ -504,14 +509,14 @@ nav {
 
 .skill-box:hover {
   transform: translateY(-10px) scale(1.1);
-  box-shadow: 0 15px 30px rgba(168, 85, 247, 0.6);
+  box-shadow: 0 15px 30px rgba(0, 255, 136, 0.6);
 }
 
 /* =============================
    Footer - Black & White Style
 ============================= */
 .footer {
-  background: #111;
+  background: #111; /* solid black background */
   color: #f5f5f5;
   padding: 40px 20px;
   text-align: center;
@@ -567,15 +572,82 @@ nav {
   color: #777;
 }
 
+
+
 /* =========================
    About Me Section
 ========================= */
 #about {
+  max-width: 900px;
   margin: 60px auto;
-  padding: 30px;
-  width: 85%;
-  background: linear-gradient(135deg, #a855f7, #6d28d9);
-  backdrop-filter: blur(10px);
+  padding: 40px 30px;
   border-radius: 15px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+#about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #00e1ff;
+  position: relative;
+}
+
+#about h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #00e1ff;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+#about p {
+  font-size: 1.1rem;
+  color: #f0f0f0;
+  line-height: 1.8;
+}
+
+.hero-content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.hero-content .text {
+  color: #00ff88;
+  font-weight: bold;
+  text-shadow: 0 0 8px #58a6ff;
+}
+/* =========================
+   Back to Top Button
+========================= */
+#backToTop {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 50px;
+  height: 50px;
+  border: none;
+  outline: none;
+  background: linear-gradient(135deg, #a855f7, #6d28d9);
+  color: #fff;
+  font-size: 1.8rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none; /* hidden by default */
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(168, 85, 247, 0.4);
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+#backToTop:hover {
+  background: linear-gradient(135deg, #9333ea, #5b21b6);
+  transform: scale(1.15) translateY(-5px);
+  box-shadow: 0 8px 25px rgba(192, 132, 252, 0.7);
 }
